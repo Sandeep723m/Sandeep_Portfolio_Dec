@@ -1,0 +1,95 @@
+{
+  "/fonts/geist-latin-var.woff": {
+    "bytes": 40624,
+    "source": "https://ysuriadesign.co/fonts/geist-latin-var.woff"
+  },
+  "/media/audio/come-n-go.mp3": {
+    "bytes": 3312332,
+    "source": "https://ysuriadesign.co/media/audio/come-n-go.mp3"
+  },
+  "/media/audio/disrespectful.mp3": {
+    "bytes": 3784724,
+    "source": "https://ysuriadesign.co/media/audio/disrespectful.mp3"
+  },
+  "/media/jumper/advanced-v2-loop.mp4": {
+    "bytes": 848434,
+    "source": "https://ysuriadesign.co/media/jumper/advanced-v2-loop.mp4"
+  },
+  "/media/jumper/advanced-v2.mp4": {
+    "bytes": 7731999,
+    "source": "https://ysuriadesign.co/media/jumper/advanced-v2.mp4"
+  },
+  "/media/jumper/base-loop.mp4": {
+    "bytes": 1173303,
+    "source": "https://ysuriadesign.co/media/jumper/base-loop.mp4"
+  },
+  "/media/jumper/base.mp4": {
+    "bytes": 5968863,
+    "source": "https://ysuriadesign.co/media/jumper/base.mp4"
+  },
+  "/media/profile.jpg": {
+    "bytes": 16778,
+    "source": "https://ysuriadesign.co/media/profile.jpg"
+  },
+  "/media/work/1-p2p/2.webp": {
+    "bytes": 179978,
+    "source": "https://ysuriadesign.co/media/work/1-p2p/2.webp"
+  },
+  "/media/work/1-p2p/3.webm": {
+    "bytes": 186238,
+    "source": "https://ysuriadesign.co/media/work/1-p2p/3.webm"
+  },
+  "/media/work/1-p2p/4.webp": {
+    "bytes": 150690,
+    "source": "https://ysuriadesign.co/media/work/1-p2p/4.webp"
+  },
+  "/media/work/1-p2p/cover.webp": {
+    "bytes": 95408,
+    "source": "https://ysuriadesign.co/media/work/1-p2p/cover.webp"
+  },
+  "/media/work/2-redstone/2.webp": {
+    "bytes": 96242,
+    "source": "https://ysuriadesign.co/media/work/2-redstone/2.webp"
+  },
+  "/media/work/2-redstone/3.webm": {
+    "bytes": 163242,
+    "source": "https://ysuriadesign.co/media/work/2-redstone/3.webm"
+  },
+  "/media/work/2-redstone/4.webm": {
+    "bytes": 1705318,
+    "source": "https://ysuriadesign.co/media/work/2-redstone/4.webm"
+  },
+  "/media/work/2-redstone/cover.webm": {
+    "bytes": 104639,
+    "source": "https://ysuriadesign.co/media/work/2-redstone/cover.webm"
+  },
+  "/media/work/3-kelp/2.webp": {
+    "bytes": 85588,
+    "source": "https://ysuriadesign.co/media/work/3-kelp/2.webp"
+  },
+  "/media/work/3-kelp/3.webp": {
+    "bytes": 98422,
+    "source": "https://ysuriadesign.co/media/work/3-kelp/3.webp"
+  },
+  "/media/work/3-kelp/4.webm": {
+    "bytes": 691354,
+    "source": "https://ysuriadesign.co/media/work/3-kelp/4.webm"
+  },
+  "/media/work/3-kelp/cover.webp": {
+    "bytes": 36838,
+    "source": "https://ysuriadesign.co/media/work/3-kelp/cover.webp"
+  },
+  "/models/figure.v2.glb": {
+    "bytes": 1964140,
+    "source": "https://ysuriadesign.co/models/figure.v2.glb"
+  },
+  "/assets/main-2KutYFEV.css": {
+    "bytes": 30784,
+    "source": "https://ysuriadesign.co/assets/main-2KutYFEV.css"
+  },
+  "/assets/main-CstO9r5j.js": {
+    "bytes": 1033934,
+    "source": "https://ysuriadesign.co/assets/main-CstO9r5j.js",
+    "local_bytes": 1495135
+  }
+}
