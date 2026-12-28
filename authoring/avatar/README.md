@@ -1,6 +1,6 @@
 # Sandeep avatar review
 
-Run `npm run dev` from the project root and open [the Sandeep preview](http://127.0.0.1:4173/?avatar=sandeep&q=low). Enter muted and scroll through the chapters. Remove the avatar parameter to compare the previous character. The switch lives in `public/custom/site-config.js`. The original GLB remains in place and a backup is stored as `original.glb`.
+Run `npm run dev` and open [the portfolio](http://127.0.0.1:4173/). The default model is `public/models/Sandeep_RedGold.glb`, copied from `review/Sandeep_Review.glb`. The files described below document the earlier design. The original figure is backed up as `original.glb`.
 
 ## Files
 

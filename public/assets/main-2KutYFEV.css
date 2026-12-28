@@ -1049,7 +1049,7 @@ body.footer-on .ft-bar > :nth-child(3) {
 .ft-mail {
   letter-spacing: -0.01em;
   color: var(--ink);
-  cursor: default;
+  cursor: pointer;
   align-items: baseline;
   gap: 12px;
   padding-bottom: 5px;

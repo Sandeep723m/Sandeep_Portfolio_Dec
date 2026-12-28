@@ -45350,6 +45350,40 @@ function Py() {
   let r = new Xo(e);
   return ((r.colorSpace = nt), r);
 }
+// The red-gold swatch in the avatar atlas identifies four strips, each
+// exported as ten pairs of opposing edge vertices (see review/shoes.py).
+function addSwooshCoordinates(geometry) {
+  const { position, uv } = geometry.attributes;
+  const trace = position.clone();
+  trace.array.fill(0);
+  geometry.setAttribute('swooshTrace', trace);
+  if (!uv) return;
+  const ids = [];
+  for (let j = 0; j < uv.count; j++) {
+    if (Math.abs(uv.getX(j) - .969) < .0001 && Math.abs(uv.getY(j) - .8046875) < .0001)
+      ids.push(j);
+  }
+  if (ids.length !== 80) return;
+  for (let start = 0; start < ids.length; start += 20) {
+    const rows = [];
+    let length = 0;
+    for (let j = start; j < start + 20; j += 2) {
+      const a = new U().fromBufferAttribute(position, ids[j]);
+      const b = new U().fromBufferAttribute(position, ids[j + 1]);
+      const width = a.distanceTo(b);
+      const center = a.lerp(b, .5);
+      if (rows.length) length += center.distanceTo(rows.at(-1).center);
+      rows.push({ j, center, width, length });
+    }
+    // Interpolate distances to both edges in model units so the border
+    // stays narrow through the bend and meets cleanly at the tapered tips.
+    for (const row of rows) {
+      const along = .5 * row.length / length;
+      trace.setXYZ(ids[row.j], along, 0, row.width);
+      trace.setXYZ(ids[row.j + 1], along, row.width, 0);
+    }
+  }
+}
 function Fy({ url: e = FIGURE.url, scale: t = FIGURE.scale } = {}) {
   let n = new yr(),
     r = new yr();
@@ -45361,6 +45395,7 @@ function Fy({ url: e = FIGURE.url, scale: t = FIGURE.scale } = {}) {
       uSpec: { value: 0.12 },
       uCharge: { value: 0 },
       uChargeT: { value: 0 },
+      uSwooshTime: { value: 0 },
       uYRange: { value: new H(0, 1) },
       uSSS: { value: 1 },
     },
@@ -45459,6 +45494,7 @@ function Fy({ url: e = FIGURE.url, scale: t = FIGURE.scale } = {}) {
       (r.position.copy(t), (r.renderOrder = 30), f.add(r), a.halos.push(r));
     }
     a.head = f;
+    addSwooshCoordinates(l.geometry);
     let h = l.material;
     ((h.side = 2),
       (h.metalness = 0),
@@ -45478,14 +45514,14 @@ function Fy({ url: e = FIGURE.url, scale: t = FIGURE.scale } = {}) {
         uniforms: i,
         keyShade: 0.5,
         vertex: (e) => (
-          (e = Q(e, `#include <common>`, `varying vec3 vObjP;`)),
-          Q(e, `#include <begin_vertex>`, `vObjP = position;`)
+          (e = Q(e, `#include <common>`, `varying vec3 vObjP, vSwoosh; attribute vec3 swooshTrace;`)),
+          Q(e, `#include <begin_vertex>`, `vObjP = position; vSwoosh = swooshTrace;`)
         ),
         fragment: (e) => (
           (e = Q(
             e,
             `#include <common>`,
-            `uniform float uRim, uShade, uSpec, uCharge, uChargeT, uSSS; uniform vec3 uRimCol; uniform vec2 uYRange; varying vec3 vObjP; float gSkin = 0.0;`,
+            `uniform float uRim, uShade, uSpec, uCharge, uChargeT, uSSS; uniform vec3 uRimCol; uniform vec2 uYRange; uniform float uSwooshTime; varying vec3 vObjP, vSwoosh; float gSkin = 0.0;`,
           )),
           (e = Q(
             e,
@@ -45526,6 +45562,20 @@ function Fy({ url: e = FIGURE.url, scale: t = FIGURE.scale } = {}) {
             `
           float rim = pow(1.0 - saturate(abs(dot(normal, normalize(vViewPosition)))), 3.0);
           totalEmissiveRadiance += uRimCol * rim * uRim;
+          // Follow one edge out and the other back, with a gold head and a red wake.
+          float edgeDist = min(vSwoosh.y, vSwoosh.z);
+          float aa = clamp(fwidth(edgeDist) * 0.5, 0.00015, 0.0015);
+          if (vSwoosh.y + vSwoosh.z > 0.0) {
+            float path = vSwoosh.y < vSwoosh.z ? vSwoosh.x : 1.0 - vSwoosh.x;
+            float phase = fract(uSwooshTime * 0.54 - path + 0.5) - 0.5;
+            float spark = exp(-phase * phase * 850.0);
+            float wake = exp(-max(phase, 0.0) * 9.0) * smoothstep(-0.045, 0.0, phase);
+            float line = 1.0 - smoothstep(0.00135 - aa, 0.00135 + aa, edgeDist);
+            float glow = exp(-edgeDist * 465.0);
+            vec3 ember = vec3(1.0, 0.042, 0.004) * (0.34 + 2.2 * wake);
+            vec3 gold = vec3(1.0, 0.57, 0.075) * (5.2 * spark + wake * 0.55);
+            totalEmissiveRadiance += (ember + gold) * (line + 0.42 * glow);
+          }
           if (uCharge > 0.001) {
             // a surge of light climbs him, feet to crown, over and over (faster as the
             // charge builds); veins of it flicker where the surge is, the silhouette holds
@@ -46334,6 +46384,7 @@ function Ky({ work: e, flight: t }) {
     ((ee += p * (1 + pe * 2.5)),
       (n.uniforms.uCharge.value = pe),
       (n.uniforms.uChargeT.value = ee),
+      (n.uniforms.uSwooshTime.value = t),
       S > 0.85 &&
         A === 0 &&
         P < 0 &&

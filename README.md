@@ -22,7 +22,7 @@ There is also a **Run local website** task in VS Code.
 | Model URL and scale, music, scroll response and effects | `public/custom/site-config.js` |
 | Site identity, hero/footer copy and links | `src/experience-shell.html` |
 | DOM typography, palette and layout | `public/custom/overrides.css`, loaded after the published stylesheet |
-| 3D figure | `public/models/figure.v2.glb`, with embedded data; import it into a GLB-compatible editor |
+| 3D figure | `public/models/Sandeep_RedGold.glb` is the default avatar. The original is preserved in `public/models/figure.v2.glb`. |
 | Source media | `public/media/`; replace files in place or update their paths in the settings |
 | Deeper motion, camera work and shaders | `public/assets/main-CstO9r5j.js` |
 

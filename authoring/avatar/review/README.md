@@ -1,6 +1,6 @@
 # Sandeep · neutral review
 
-Open Studio_Review.html locally for the approved sheet, previous portraits, updated neutral views and reimported GLB tests. Sandeep_Review.blend is an editable revision of the prior master. The backup folder contains verified copies of the previous master and GLB. The website continues to use the previous assets.
+Open Studio_Review.html locally for the approved sheet, previous portraits, updated neutral views and reimported GLB tests. Sandeep_Review.blend is an editable revision of the prior master. The backup folder contains verified copies of the previous master and GLB. The portfolio loads a copy of Sandeep_Review.glb at `public/models/Sandeep_RedGold.glb` by default.
 
 ## Inspection
 

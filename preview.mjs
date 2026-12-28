@@ -9,7 +9,7 @@ const companionFiles = new Set([
   '/media/jumper/advanced-v2.mp4',
   '/media/jumper/base.mp4',
 ]);
-const mime = {'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8',
+const mime = {'.webmanifest':'application/manifest+json','.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8',
  '.js':'text/javascript; charset=utf-8','.json':'application/json; charset=utf-8',
  '.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg',
  '.webp':'image/webp','.avif':'image/avif','.gif':'image/gif','.ico':'image/x-icon',

@@ -7,7 +7,7 @@ export const CHAPTERS = [
     {
       id: `origin`,
       title: `One person`,
-      line: `Design engineer and marketing motion designer. Brand, product, motion and code — I do all of it.`,
+      line: `Design engineer, product designer and marketer. Brand, product, motion and code — I do all of it.`,
     },
     { id: `memory`, title: `Design as we know it is dead`, line: `` },
     {
@@ -34,8 +34,8 @@ export const CHAPTERS = [
       title: `What’s next`,
       line: `Bring the idea. I’ll take it all the way to launch.`,
       stats: [
-        [`130+`, `institutional clients designed for`],
-        [`40+`, `networks shipped across`],
+        [`50+`, `institutional clients designed for`],
+        [`20+`, `networks shipped across`],
       ],
     },
   ];
@@ -48,7 +48,7 @@ export const PROJECTS = [
       name: `P2P.org`,
       tag: `Brand · Product · Marketing`,
       color: `#3b7bff`,
-      desc: `Brand, product and marketing for the world’s largest non-custodial staking provider. Joined at $6B TVL, left at $10B — decks, one-pagers and campaigns across 40+ networks and 130+ institutional clients.`,
+      desc: `Brand, product and marketing for the world’s largest non-custodial staking provider. Joined at $6B TVL, left at $10B — decks, one-pagers and campaigns across 20+ networks and 50+ institutional clients.`,
       cover: { type: `image`, src: `${mediaRoot}/1-p2p/cover.webp` },
       media: [
         { type: `image`, src: `${mediaRoot}/1-p2p/cover.webp` },
@@ -111,8 +111,7 @@ export const PROJECTS = [
     },
   ];
 
-const reviewAvatar = new URLSearchParams(globalThis.location?.search).get("avatar") === "sandeep";
-export const FIGURE = { url: reviewAvatar ? "/models/Sandeep_Avatar_Web.glb" : "/models/figure.v2.glb", scale: 2 };
+export const FIGURE = { url: "/models/Sandeep_RedGold.glb", scale: 2 };
 export const AUDIO_TRACKS = [
   "/media/audio/disrespectful.mp3",
   "/media/audio/come-n-go.mp3",
