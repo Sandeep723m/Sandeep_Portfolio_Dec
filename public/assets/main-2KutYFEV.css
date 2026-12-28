@@ -1137,7 +1137,8 @@ body.footer-on .ft-bar > :nth-child(3) {
   text-decoration: none;
   display: inline-flex;
 }
-.basic-x {
+.basic-x,
+.basic-linkedin {
   width: 30px;
   padding: 0;
 }
