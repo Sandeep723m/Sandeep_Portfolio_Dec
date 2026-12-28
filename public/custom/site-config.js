@@ -111,7 +111,8 @@ export const PROJECTS = [
     },
   ];
 
-export const FIGURE = { url: "/models/figure.v2.glb", scale: 2 };
+const reviewAvatar = new URLSearchParams(globalThis.location?.search).get("avatar") === "sandeep";
+export const FIGURE = { url: reviewAvatar ? "/models/Sandeep_Avatar_Web.glb" : "/models/figure.v2.glb", scale: 2 };
 export const AUDIO_TRACKS = [
   "/media/audio/disrespectful.mp3",
   "/media/audio/come-n-go.mp3",

@@ -1,2 +1,2 @@
-Unmodified public browser files for comparison. These are not the author's uncompiled repository.
-Run the editable copy from the project root. The production HTML here is preserved as-is, including its live-site paths and links.
+This comparison page uses Sandeep’s branding with the published CSS and JavaScript.
+Run the editable portfolio from the project root.

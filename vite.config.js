@@ -10,7 +10,7 @@ const mediaFiles = new Map([
 
 function companionMedia() {
   return {
-    name: 'ysuria-companion-media',
+    name: 'sandeep-companion-media',
     async generateBundle() {
       for (const filename of mediaFiles.values()) {
         try {

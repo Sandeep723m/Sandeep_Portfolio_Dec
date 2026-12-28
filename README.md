@@ -1,10 +1,10 @@
-# Ysuria Design · React and WebGL front end
+# Sandeep — Design Engineer
 
-A React and Vite app built around the public browser files of [Ysuria Design](https://ysuriadesign.co/). React mounts the page shell, then starts the original Three.js runtime after its expected DOM is ready. The canvas, scene graph, input, and animation loop remain under that runtime's control so React does not reconcile their DOM while the scene is running. The basic portfolio on `ysuriadesign.com`, social profiles and Awwwards are external links, not part of this site.
+Sandeep’s interactive portfolio brings design, motion and code together in a scroll-driven WebGL experience. React mounts the page, Three.js runs the 3D scenes and Vite handles local development and production builds.
 
 ## Run locally
 
-1. Open the **Ysuria-Design** folder in VS Code. The app and gallery media are self-contained in this project.
+1. Open the **Sandeep_Portfolio_Dec** folder in VS Code. The app and gallery media are self-contained in this project.
 2. Run `npm install`, then `npm run dev`. Use Node.js 20.19+.
 3. Open **http://127.0.0.1:4173/** in a browser with WebGL 2 and hardware acceleration. Wait for the opening scene to compile, then choose **Enter muted** or **Enter with sound**.
 4. For a slower device, try **http://127.0.0.1:4173/?q=low**. The original quality controls also support `?q=high`. Do not open the HTML with a `file://` URL.
@@ -45,4 +45,4 @@ The asset manifest lists the original URLs for the collected files. The bundled 
 ## Authoring and reference files in this delivery
 
 - `authoring/figure-from-public-glb.blend` is an editable Blender conversion of the public figure, not the author's native production file. See the authoring README for what transfers and what remains in code.
-- `reference/published/` contains the original, unmodified public HTML, CSS and compiled JS as served, for comparison.
+- `reference/published/` contains the reference page with Sandeep’s branding alongside the original published CSS and compiled JavaScript.
