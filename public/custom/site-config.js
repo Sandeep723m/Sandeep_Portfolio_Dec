@@ -18,7 +18,7 @@ export const CHAPTERS = [
     {
       id: `work`,
       title: `The work`,
-      line: `Staking, restaking, oracles, cross-chain. P2P.org, Kelp DAO, RedStone, LI.FI.`,
+      line: `SaaS, healthcare, fintech, clean energy, enterprise. Threatsense.ai, Tula Carbon, Clouds & Spirits, KAA Dentals.`,
     },
     {
       id: `threshold`,

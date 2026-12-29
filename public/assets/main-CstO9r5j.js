@@ -40759,8 +40759,8 @@ function q_(e) {
     (n.throughPoint = (e) => E(e)));
   let j = new G_([
       { label: `Branding`, at: new U(-2.7 / 2, 1.5, 0), side: -1 },
-      { label: `Framer`, at: new U(h / 2, 1.9, 0), side: 1 },
-      { label: `Figma`, at: new U(h / 2, -0.4, 0), side: 1 },
+      { label: `Framer development`, at: new U(h / 2, 1.9, 0), side: 1 },
+      { label: `Design systems`, at: new U(h / 2, -0.4, 0), side: 1 },
       { label: `Design engineering`, at: new U(-2.7 / 2, -1.1, 0), side: -1 },
       { label: `Product design`, at: new U(h / 2, -1.9, 0), side: 1 },
     ]),
