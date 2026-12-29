@@ -25,8 +25,8 @@ export const CHAPTERS = [
       title: `Shipped`,
       line: `Products, campaigns and launch films that grew the numbers. And sites like this one.`,
       stats: [
-        [`$6B → $10B`, `TVL at P2P.org while I ran brand and product`],
-        [`$990M → $2B`, `TVL at Kelp DAO`],
+        [`$100K → $500K`, `Designer at Web Anatomy while I ran brand and product`],
+        [`£90K → £200K`, `Designer for KAA Dentals while I ran campaigns and restaking`],
       ],
     },
     {
